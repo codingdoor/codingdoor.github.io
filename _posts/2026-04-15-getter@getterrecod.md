@@ -1,7 +1,7 @@
 ---
 title: "getter의 3가지 방식(getter, @Getter, record)"
 date: 2026-04-15 22:28:00 +0900
-categories: [Java]
+categories: [spring]
 tags: [java, spring]
 ---
 ## getter 방식 3가지 비교
